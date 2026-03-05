@@ -2,6 +2,12 @@ package com.msedcl.main.util;
 
 public class Emp_fun {
 	
+	@Override
+	public String toString() {
+		return "Emp_fun [Emp_id=" + Emp_id + ", Emp_name=" + Emp_name + ", dept=" + dept + "]";
+	}
+
+
 	public int  Emp_id=1;
 	public String Emp_name="EMPLOYEE1";
 	public String dept="IT";
