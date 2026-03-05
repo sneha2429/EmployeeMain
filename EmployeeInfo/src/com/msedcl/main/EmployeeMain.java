@@ -9,6 +9,8 @@ public class EmployeeMain {
 		Emp_fun empfun=new  Emp_fun();
 		System.out.println(empfun.getDept());
 		
+		System.out.println(empfun.toString());
+		
 		
 	}
 }
